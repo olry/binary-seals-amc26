@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "clothing_manteau_hiver_silhouette", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M36.21,11.17 L55,16.56 L73.79,11.17 L101.97,22.72 L101.97,74.3 L86.94,74.3 L86,38.12 L86,88.16 L24,88.16 L24,38.12 L23.06,74.3 L8.03,74.3 L8.03,22.72 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M30.25,32.25 H79.75"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M30.25,43.25 H79.75"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M30.25,54.25 H79.75"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M30.25,65.25 H79.75"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M30.25,76.25 H79.75"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10.09,40.96 H99.91"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.38"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10.09,51.96 H99.91"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.38"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10.09,61.12 H99.91"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.38"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M34.63,25.83 a20.37,17.88 0 0,1 40.74,0 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M55,20.33 V88.16"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.29"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M61.82,33.17 H70.18 a1.32,1.32 0 0,1 1.32,1.32 V50.18 a1.32,1.32 0 0,1 -1.32,1.32 H61.82 a1.32,1.32 0 0,1 -1.32,-1.32 V34.49 a1.32,1.32 0 0,1 1.32,-1.32 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

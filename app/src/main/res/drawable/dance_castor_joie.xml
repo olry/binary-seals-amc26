@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "dance_castor_joie", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M55,98 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0 Z"
+        android:fillColor="#A0663C" />
+    <path
+        android:pathData="M111,98 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0 Z"
+        android:fillColor="#A0663C" />
+    <path
+        android:pathData="M61.2,101.6 a10.8,7.2 0 0,1 21.6,0"
+        android:strokeColor="#2A1A12"
+        android:strokeWidth="4.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M117.2,101.6 a10.8,7.2 0 0,1 21.6,0"
+        android:strokeColor="#2A1A12"
+        android:strokeWidth="4.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M94,140 a6,3 0 0,0 12,0"
+        android:strokeColor="#2A1A12"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

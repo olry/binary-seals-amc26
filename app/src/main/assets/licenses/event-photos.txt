@@ -1,0 +1,171 @@
+Event photos (assets/events/*.jpg)
+
+From Wikimedia Commons, resized for the app. Each is used under the license shown; see its page for details.
+
+jean-talon.jpg — Marché Jean-Talon
+  Photo: Marché Jean-Talon 05-11-2024.jpg
+  Author: Brandon Moore (Raskuly)
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:March%C3%A9_Jean-Talon_05-11-2024.jpg
+
+schwartz.jpg — Schwartz's
+  Photo: Schwartz's Deli 2026.jpg
+  Author: Canmenwalker
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Schwartz%27s_Deli_2026.jpg
+
+tour-de-lile.jpg — Tour de l'île
+  Photo: The Tour de l'Ile de Montreal 2009.jpg
+  Author: RedAndr
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:The_Tour_de_l%27Ile_de_Montreal_2009.jpg
+
+mont-royal.jpg — Parc du Mont-Royal
+  Photo: Kondiaronk Belvedere, Montreal city, Canada.jpg
+  Author: Wilfredor
+  License: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  Source: https://commons.wikimedia.org/wiki/File:Kondiaronk_Belvedere,_Montreal_city,_Canada.jpg
+
+vieux-port.jpg — Vieux-Port
+  Photo: Montreal Old port.jpg
+  Author: Krestavilis at English Wikipedia
+  License: Public domain
+  Source: https://commons.wikimedia.org/wiki/File:Montreal_Old_port.jpg
+
+notre-dame.jpg — Basilique Notre-Dame
+  Photo: Basílica de Notre-Dame, Montreal, Canadá, 2017-08-11, DD 26-28 HDR.jpg
+  Author: Diego Delso
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-11,_DD_26-28_HDR.jpg
+
+biodome.jpg — Biodôme
+  Photo: Biodome Montreal.jpg
+  Author: PtitLutin (photograph); Roger Taillibert (architect)
+  License: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
+  Source: https://commons.wikimedia.org/wiki/File:Biodome_Montreal.jpg
+
+jardin-botanique.jpg — Jardin botanique
+  Photo: Botanical Gardens H.JPG
+  Author: GarrettRock (talk) (Uploads)
+  License: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+  Source: https://commons.wikimedia.org/wiki/File:Botanical_Gardens_H.JPG
+
+mbam.jpg — Musée des beaux-arts
+  Photo: Museum of Fine Arts, main entrance, Montreal.jpg
+  Author: Thomas Ledl
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Museum_of_Fine_Arts,_main_entrance,_Montreal.jpg
+
+atwater.jpg — Marché Atwater
+  Photo: AtwaterMarket.jpg
+  Author: Colin Rose from Montreal, Canada
+  License: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  Source: https://commons.wikimedia.org/wiki/File:AtwaterMarket.jpg
+
+oratoire.jpg — Oratoire Saint-Joseph
+  Photo: Oratoire Saint-Joseph du Mont-Royal - Montreal.jpg
+  Author: Paolo Costa Baldi
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Oratoire_Saint-Joseph_du_Mont-Royal_-_Montreal.jpg
+
+habitat-67.jpg — Habitat 67
+  Photo: Habitat 67 2019 dllu 01.jpg
+  Author: Dllu
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Habitat_67_2019_dllu_01.jpg
+
+st-viateur.jpg — St-Viateur Bagel
+  Photo: St-Viateur Bagel.jpg
+  Author: Iwona Erskine-Kellie from Vancouver, Canada
+  License: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source: https://commons.wikimedia.org/wiki/File:St-Viateur_Bagel.jpg
+
+la-banquise.jpg — La Banquise
+  Photo: LaBanquise.jpg
+  Author: Andy Liang
+  License: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  Source: https://commons.wikimedia.org/wiki/File:LaBanquise.jpg
+
+joe-beef.jpg — Joe Beef
+  Photo: Joe Beef Restaurant Montreal.jpg
+  Author: GluteGod84
+  License: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  Source: https://commons.wikimedia.org/wiki/File:Joe_Beef_Restaurant_Montreal.jpg
+
+au-pied-de-cochon.jpg — Au Pied de Cochon
+  Photo: Poutine au foie gras.jpg
+  Author: Pasco Olivier
+  License: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source: https://commons.wikimedia.org/wiki/File:Poutine_au_foie_gras.jpg
+
+olive-et-gourmando.jpg — Olive et Gourmando
+  Photo: Bonsecours aglow.jpg
+  Author: Payton Chung from Chicago, USA
+  License: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source: https://commons.wikimedia.org/wiki/File:Bonsecours_aglow.jpg
+
+kazu.jpg — Kazu
+  Photo: Izakaya Exterior Gotanda.jpg
+  Author: Japanexperterna.se
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Izakaya_Exterior_Gotanda.jpg
+
+dieu-du-ciel.jpg — Dieu du Ciel!
+  Photo: Brasserie-dieu-du-ciel1-500x421.jpg
+  Author: Andrea Gattini
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Brasserie-dieu-du-ciel1-500x421.jpg
+
+canadiens-bruins.jpg — Canadiens vs Bruins
+  Photo: Montreal-CH-CentreBell.jpg
+  Author: Datch78
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Montreal-CH-CentreBell.jpg
+
+osm-messiah.jpg — OSM: Handel's Messiah
+  Photo: Maison symphonique 45.jpg
+  Author: Jeangagnon
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Maison_symphonique_45.jpg
+
+marche-noel.jpg — Marché de Noël de l'Atwater
+  Photo: Marche Atwater 23.jpg
+  Author: Jeangagnon
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Marche_Atwater_23.jpg
+
+igloofest.jpg — Igloofest Preview
+  Photo: Igloofest.2009.jpg
+  Author: Francis Bourgouin
+  License: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source: https://commons.wikimedia.org/wiki/File:Igloofest.2009.jpg
+
+casse-noisette.jpg — Les Grands Ballets: Casse-Noisette
+  Photo: PlacedesArts Credit Caroline Bergeron.jpg
+  Author: © Caroline Bergeron
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:PlacedesArts_Credit_Caroline_Bergeron.jpg
+
+just-for-laughs.jpg — Just For Laughs Comedy Night
+  Photo: Festival Juste pour rire de Montréal, Québec.jpg
+  Author: Noël, Béatrice
+  License: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Festival_Juste_pour_rire_de_Montr%C3%A9al,_Qu%C3%A9bec.jpg
+
+skating-esplanade.jpg — Skating at Esplanade Tranquille
+  Photo: Esplanade Tranquille (Quartier des spectacles de Montréal), February 23, 2024.jpg
+  Author: D. Benjamin Miller
+  License: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  Source: https://commons.wikimedia.org/wiki/File:Esplanade_Tranquille_(Quartier_des_spectacles_de_Montr%C3%A9al),_February_23,_2024.jpg
+
+jazz-upstairs.jpg — Jazz au Upstairs
+  Photo: Max Leven performing at Upstairs Jazz Bar, Montreal, July 2025.png
+  Author: Overseesaw
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Max_Leven_performing_at_Upstairs_Jazz_Bar,_Montreal,_July_2025.png
+
+new-years-vieux-port.jpg — New Year's Eve at the Old Port
+  Photo: Montreal Clock Tower, Fireworks.jpg
+  Author: Michael Vesia
+  License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Montreal_Clock_Tower,_Fireworks.jpg

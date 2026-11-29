@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "clothing_chandail_hockey", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M36.21,11.17 L55,16.3 L73.79,11.17 L101.97,22.17 L101.97,71.3 L86.94,71.3 L86,36.84 L86,84.5 L24,84.5 L24,36.84 L23.06,71.3 L8.03,71.3 L8.03,22.17 Z"
+        android:fillColor="#C8102E" />
+    <group>
+        <clip-path android:pathData="M36.21,11.17 L55,16.3 L73.79,11.17 L101.97,22.17 L101.97,71.3 L86.94,71.3 L86,36.84 L86,84.5 L24,84.5 L24,36.84 L23.06,71.3 L8.03,71.3 L8.03,22.17 Z" />
+    <path
+        android:pathData="M31.79,42.33 H78.21 a1.54,1.54 0 0,1 1.54,1.54 V53.62 a1.54,1.54 0 0,1 -1.54,1.54 H31.79 a1.54,1.54 0 0,1 -1.54,-1.54 V43.87 a1.54,1.54 0 0,1 1.54,-1.54 Z"
+        android:fillColor="#1F3E9E" />
+    <path
+        android:pathData="M32.45,39.59 H77.55 a2.2,2.2 0 0,1 2.2,2.2 V55.71 a2.2,2.2 0 0,1 -2.2,2.2 H32.45 a2.2,2.2 0 0,1 -2.2,-2.2 V41.79 a2.2,2.2 0 0,1 2.2,-2.2 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M1.76,46 H22.08 a1.76,1.76 0 0,1 1.76,1.76 V58.91 a1.76,1.76 0 0,1 -1.76,1.76 H1.76 a1.76,1.76 0 0,1 -1.76,-1.76 V47.76 a1.76,1.76 0 0,1 1.76,-1.76 Z"
+        android:fillColor="#1F3E9E" />
+    <path
+        android:pathData="M87.92,46 H108.24 a1.76,1.76 0 0,1 1.76,1.76 V58.91 a1.76,1.76 0 0,1 -1.76,1.76 H87.92 a1.76,1.76 0 0,1 -1.76,-1.76 V47.76 a1.76,1.76 0 0,1 1.76,-1.76 Z"
+        android:fillColor="#1F3E9E" />
+    <path
+        android:pathData="M30.25,71.67 H79.75"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.67"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M30.25,76.25 H79.75"
+        android:strokeColor="#1F3E9E"
+        android:strokeWidth="3.67"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <path
+        android:pathData="M36.21,11.17 L55,16.3 L73.79,11.17 L101.97,22.17 L101.97,71.3 L86.94,71.3 L86,36.84 L86,84.5 L24,84.5 L24,36.84 L23.06,71.3 L8.03,71.3 L8.03,22.17 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M44,12.08 a11,15.58 0 0,0 22,0 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M45.84,12.08 a9.16,3.21 0 0,0 18.33,0"
+        android:strokeColor="#1F3E9E"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M51.34,23.54 a3.66,1.38 0 1,0 7.33,0 a3.66,1.38 0 1,0 -7.33,0 Z"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="1.38"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

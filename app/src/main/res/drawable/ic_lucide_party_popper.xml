@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lucide icon "party-popper" (lucide.dev, ISC licence), converted for Android. Tint it with the Icon composable. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M 5.8,11.3 L 2,22 l 10.7,-3.79"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M 4,3 l 0.01,0"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M 22,8 l 0.01,0"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M 15,2 l 0.01,0"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M 22,20 l 0.01,0"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="m 22,2 l -2.24,0.75 a 2.9,2.9 0 0,0 -1.96,3.12 c 0.1,0.86 -0.57,1.63 -1.45,1.63 l -0.38,0 c -0.86,0 -1.6,0.6 -1.76,1.44 L 14,10"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="m 22,13 l -0.82,-0.33 c -0.86,-0.34 -1.82,0.2 -1.98,1.11 c -0.11,0.7 -0.72,1.22 -1.43,1.22 L 17,15"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="m 11,2 l 0.33,0.82 c 0.34,0.86 -0.2,1.82 -1.11,1.98 C 9.52,4.9 9,5.52 9,6.23 L 9,7"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M 11,13 c 1.93,1.93 2.83,4.17 2,5 c -0.83,0.83 -3.07,-0.07 -5,-2 c -1.93,-1.93 -2.83,-4.17 -2,-5 c 0.83,-0.83 3.07,0.07 5,2 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

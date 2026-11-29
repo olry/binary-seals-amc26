@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "clothing_chapeau_paille_silhouette", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M7.34,58.83 a47.66,14.66 0 1,0 95.33,0 a47.66,14.66 0 1,0 -95.33,0 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M33.8,35 H76.2 a2.64,2.64 0 0,1 2.64,2.64 V54.36 a2.64,2.64 0 0,1 -2.64,2.64 H33.8 a2.64,2.64 0 0,1 -2.64,-2.64 V37.64 a2.64,2.64 0 0,1 2.64,-2.64 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M32.37,49.67 H77.63 a1.21,1.21 0 0,1 1.21,1.21 V58.54 a1.21,1.21 0 0,1 -1.21,1.21 H32.37 a1.21,1.21 0 0,1 -1.21,-1.21 V50.88 a1.21,1.21 0 0,1 1.21,-1.21 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M20.16,68.46 a34.84,30.71 0 0,1 69.67,0"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M78.84,57.67 a3.49,2.99 0 1,0 6.97,0 a3.49,2.99 0 1,0 -6.97,0 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

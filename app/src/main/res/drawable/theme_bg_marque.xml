@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "theme_bg_marque", Marque blanche: the header decor in the brand colour alone, from the Figma Tokens mode. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="412dp"
+    android:height="387dp"
+    android:viewportWidth="412"
+    android:viewportHeight="387">
+    <path android:pathData="M0,0 H412 V387 H0 Z" android:fillColor="#EFF0F8" />
+    <path android:pathData="M120,387 Q149.2,150 412,150 L412,387 Z" android:fillColor="#5B6CB8" android:fillAlpha="0.2" />
+    <path android:pathData="M220,387 Q239.2,190 412,190 L412,387 Z" android:fillColor="#5B6CB8" android:fillAlpha="0.34" />
+    <path android:pathData="M0,356 H412 V387 H0 Z" android:fillColor="#5B6CB8" android:fillAlpha="0.12" />
+    <path android:pathData="M318,70 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 Z" android:fillColor="#5B6CB8" android:fillAlpha="0.35" />
+    <path android:pathData="M261,110 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z" android:fillColor="#5B6CB8" android:fillAlpha="0.25" />
+    <path android:pathData="M54,80 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 Z" android:fillColor="#5B6CB8" android:fillAlpha="0.25" />
+    <path android:pathData="M106,50 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" android:fillColor="#5B6CB8" android:fillAlpha="0.25" />
+</vector>

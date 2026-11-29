@@ -1,0 +1,393 @@
+{
+  "achievements": [
+    {
+      "id": "welcome-pack",
+      "title": "Bienvenue à Montréal",
+      "rule": {
+        "type": "VISIT_COUNT",
+        "count": 0
+      },
+      "rewardItemIds": [
+        "hoodie",
+        "hoodie-mtl",
+        "theme-hiver",
+        "theme-printemps",
+        "theme-ete",
+        "theme-automne",
+        "theme-marque",
+        "visage-neutre",
+        "visage-content",
+        "visage-clin-doeil",
+        "tuque-montreal"
+      ]
+    },
+    {
+      "id": "first-visit",
+      "title": "Premier pas",
+      "rule": {
+        "type": "VISIT_COUNT",
+        "count": 1
+      },
+      "rewardItemIds": [
+        "beret"
+      ]
+    },
+    {
+      "id": "explorer",
+      "title": "Explorateur urbain",
+      "rule": {
+        "type": "VISIT_COUNT",
+        "count": 2
+      },
+      "rewardItemIds": [
+        "visage-etoiles"
+      ]
+    },
+    {
+      "id": "passport-tour-montreal",
+      "title": "Vrai Montréalais",
+      "rule": {
+        "type": "COMPLETE_PASSPORT",
+        "passportId": "tour-montreal"
+      },
+      "rewardItemIds": [
+        "chandail-hockey"
+      ]
+    },
+    {
+      "id": "passport-culture-patrimoine",
+      "title": "Gardien du patrimoine",
+      "rule": {
+        "type": "COMPLETE_PASSPORT",
+        "passportId": "culture-patrimoine"
+      },
+      "rewardItemIds": [
+        "manteau-hiver"
+      ]
+    },
+    {
+      "id": "face-grand-air",
+      "title": "Grand air",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "mont-royal"
+      },
+      "rewardItemIds": [
+        "visage-etoiles"
+      ]
+    },
+    {
+      "id": "face-quelle-surprise",
+      "title": "Quelle surprise !",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "biodome"
+      },
+      "rewardItemIds": [
+        "visage-surpris"
+      ]
+    },
+    {
+      "id": "face-pince-sans-rire",
+      "title": "Pince-sans-rire",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "just-for-laughs"
+      },
+      "rewardItemIds": [
+        "visage-surpris"
+      ]
+    },
+    {
+      "id": "face-coup-de-coeur",
+      "title": "Coup de cœur",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "jardin-botanique"
+      },
+      "rewardItemIds": [
+        "visage-amoureux"
+      ]
+    },
+    {
+      "id": "face-berceuse",
+      "title": "Berceuse",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "osm-messiah"
+      },
+      "rewardItemIds": [
+        "visage-endormi"
+      ]
+    },
+    {
+      "id": "face-feux-artifice",
+      "title": "Feux d'artifice",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "new-years-vieux-port"
+      },
+      "rewardItemIds": [
+        "visage-etoiles"
+      ]
+    },
+    {
+      "id": "prize-jean-talon",
+      "title": "Marché Jean-Talon",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "jean-talon"
+      },
+      "rewardItemIds": [
+        "chemise-rouge"
+      ]
+    },
+    {
+      "id": "prize-joe-beef",
+      "title": "Joe Beef",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "joe-beef"
+      },
+      "rewardItemIds": [
+        "visage-endormi"
+      ]
+    },
+    {
+      "id": "prize-au-pied-de-cochon",
+      "title": "Au Pied de Cochon",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "au-pied-de-cochon"
+      },
+      "rewardItemIds": [
+        "chemise-rouge"
+      ]
+    },
+    {
+      "id": "prize-la-banquise",
+      "title": "La Banquise",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "la-banquise"
+      },
+      "rewardItemIds": [
+        "manteau-hiver"
+      ]
+    },
+    {
+      "id": "prize-marche-noel",
+      "title": "Marché de Noël de l'Atwater",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "marche-noel"
+      },
+      "rewardItemIds": [
+        "manteau-hiver"
+      ]
+    },
+    {
+      "id": "prize-igloofest",
+      "title": "Avant-première Igloofest",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "igloofest"
+      },
+      "rewardItemIds": [
+        "visage-etoiles"
+      ]
+    },
+    {
+      "id": "prize-canadiens-bruins",
+      "title": "Canadiens vs Bruins",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "canadiens-bruins"
+      },
+      "rewardItemIds": [
+        "chandail-hockey"
+      ]
+    },
+    {
+      "id": "prize-tour-de-lile",
+      "title": "Tour de l'île",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "tour-de-lile"
+      },
+      "rewardItemIds": [
+        "maillot-cycliste"
+      ]
+    },
+    {
+      "id": "prize-dieu-du-ciel",
+      "title": "Dieu du Ciel!",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "dieu-du-ciel"
+      },
+      "rewardItemIds": [
+        "maillot-equipe"
+      ]
+    },
+    {
+      "id": "prize-jazz-upstairs",
+      "title": "Jazz au Upstairs",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "jazz-upstairs"
+      },
+      "rewardItemIds": [
+        "tshirt-groupe"
+      ]
+    },
+    {
+      "id": "prize-st-viateur",
+      "title": "St-Viateur Bagel",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "st-viateur"
+      },
+      "rewardItemIds": [
+        "tshirt-groupe"
+      ]
+    },
+    {
+      "id": "prize-schwartz",
+      "title": "Schwartz's",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "schwartz"
+      },
+      "rewardItemIds": [
+        "impermeable"
+      ]
+    },
+    {
+      "id": "prize-habitat-67",
+      "title": "Habitat 67",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "habitat-67"
+      },
+      "rewardItemIds": [
+        "visage-surpris"
+      ]
+    },
+    {
+      "id": "prize-kazu",
+      "title": "Kazu",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "kazu"
+      },
+      "rewardItemIds": [
+        "visage-amoureux"
+      ]
+    },
+    {
+      "id": "prize-notre-dame",
+      "title": "Basilique Notre-Dame",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "notre-dame"
+      },
+      "rewardItemIds": [
+        "beret"
+      ]
+    },
+    {
+      "id": "prize-mbam",
+      "title": "Musée des beaux-arts",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "mbam"
+      },
+      "rewardItemIds": [
+        "beret"
+      ]
+    },
+    {
+      "id": "prize-oratoire",
+      "title": "Oratoire Saint-Joseph",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "oratoire"
+      },
+      "rewardItemIds": [
+        "beret"
+      ]
+    },
+    {
+      "id": "prize-casse-noisette",
+      "title": "Les Grands Ballets: Casse-Noisette",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "casse-noisette"
+      },
+      "rewardItemIds": [
+        "visage-endormi"
+      ]
+    },
+    {
+      "id": "prize-vieux-port",
+      "title": "Vieux-Port",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "vieux-port"
+      },
+      "rewardItemIds": [
+        "chapeau-paille"
+      ]
+    },
+    {
+      "id": "prize-atwater",
+      "title": "Marché Atwater",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "atwater"
+      },
+      "rewardItemIds": [
+        "chapeau-paille"
+      ]
+    },
+    {
+      "id": "prize-olive-et-gourmando",
+      "title": "Olive et Gourmando",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "olive-et-gourmando"
+      },
+      "rewardItemIds": [
+        "visage-amoureux"
+      ]
+    },
+    {
+      "id": "prize-skating-esplanade",
+      "title": "Patin à l'Esplanade Tranquille",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "skating-esplanade"
+      },
+      "rewardItemIds": [
+        "patins"
+      ]
+    },
+    {
+      "id": "prize-hackathon-amc",
+      "title": "Hackathon AMC 2026",
+      "rule": {
+        "type": "VISIT_EVENT",
+        "eventId": "hackathon-amc"
+      },
+      "rewardItemIds": [
+        "hoodie-amc",
+        "hoodie-intact",
+        "parapluie-intact",
+        "hoodie-ets",
+        "hoodie-redbull",
+        "hoodie"
+      ]
+    }
+  ]
+}

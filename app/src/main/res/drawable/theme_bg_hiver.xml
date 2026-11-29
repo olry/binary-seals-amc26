@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "theme_bg_hiver", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="412dp"
+    android:height="387dp"
+    android:viewportWidth="412"
+    android:viewportHeight="387">
+    <path
+        android:pathData="M0,0 H412 V387 H0 Z"
+        android:fillColor="#D7ECFA" />
+    <path
+        android:pathData="M0,241.68 H412 V387 H0 Z"
+        android:fillColor="#EEF6FC" />
+    <path
+        android:pathData="M0,267.92 H412 V387 H0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M0,356.04 H412 V387 H0 Z"
+        android:fillColor="#E3EEF7" />
+    <path
+        android:pathData="M24.09,369 H27.91 a0.6,0.6 0 0,1 0.6,0.6 V383.38 a0.6,0.6 0 0,1 -0.6,0.6 H24.09 a0.6,0.6 0 0,1 -0.6,-0.6 V369.61 a0.6,0.6 0 0,1 0.6,-0.6 Z"
+        android:fillColor="#6B4423" />
+    <path
+        android:pathData="M26,337.39 L38.48,370.13 L13.51,370.13 Z"
+        android:fillColor="#2F6B4F" />
+    <path
+        android:pathData="M26,337.39 L34.36,358.52 L17.63,358.52 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M52.63,375.2 H55.35 a0.43,0.43 0 0,1 0.43,0.43 V385.56 a0.43,0.43 0 0,1 -0.43,0.43 H52.63 a0.43,0.43 0 0,1 -0.43,-0.43 V375.63 a0.43,0.43 0 0,1 0.43,-0.43 Z"
+        android:fillColor="#6B4423" />
+    <path
+        android:pathData="M53.99,349.19 L62.99,374.93 L44.99,374.93 Z"
+        android:fillColor="#2F6B4F" />
+    <path
+        android:pathData="M53.99,349.19 L58.87,363.32 L49.11,363.32 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M384.09,369 H387.91 a0.6,0.6 0 0,1 0.6,0.6 V383.38 a0.6,0.6 0 0,1 -0.6,0.6 H384.09 a0.6,0.6 0 0,1 -0.6,-0.6 V369.61 a0.6,0.6 0 0,1 0.6,-0.6 Z"
+        android:fillColor="#6B4423" />
+    <path
+        android:pathData="M386,337.39 L398.49,370.13 L373.52,370.13 Z"
+        android:fillColor="#2F6B4F" />
+    <path
+        android:pathData="M386,337.39 L394.37,358.52 L377.64,358.52 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M356.65,375.2 H359.37 a0.43,0.43 0 0,1 0.43,0.43 V385.56 a0.43,0.43 0 0,1 -0.43,0.43 H356.65 a0.43,0.43 0 0,1 -0.43,-0.43 V375.63 a0.43,0.43 0 0,1 0.43,-0.43 Z"
+        android:fillColor="#6B4423" />
+    <path
+        android:pathData="M358.01,349.19 L367.01,374.93 L349.01,374.93 Z"
+        android:fillColor="#2F6B4F" />
+    <path
+        android:pathData="M358.01,349.19 L362.89,363.32 L353.13,363.32 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M36.92,70.01 a3.09,3.1 0 1,0 6.18,0 a3.09,3.1 0 1,0 -6.18,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M106.21,96.13 a3.09,3.1 0 1,0 6.18,0 a3.09,3.1 0 1,0 -6.18,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M299.44,91.72 a3.09,3.1 0 1,0 6.18,0 a3.09,3.1 0 1,0 -6.18,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M345.96,66.49 a3.09,3.1 0 1,0 6.18,0 a3.09,3.1 0 1,0 -6.18,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M66.41,29.06 a3.09,3.1 0 1,0 6.18,0 a3.09,3.1 0 1,0 -6.18,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M246.62,15.94 a3.09,3.1 0 1,0 6.18,0 a3.09,3.1 0 1,0 -6.18,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M328.53,21.32 a3.09,3.1 0 1,0 6.18,0 a3.09,3.1 0 1,0 -6.18,0 Z"
+        android:fillColor="#FFFFFF" />
+</vector>

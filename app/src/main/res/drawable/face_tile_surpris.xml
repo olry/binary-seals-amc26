@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "face_tile_surpris", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M18.34,46 a36.66,36.67 0 1,0 73.33,0 a36.66,36.67 0 1,0 -73.33,0 Z"
+        android:fillColor="#F7F7F2"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M24.75,57 a6.42,4.13 0 1,0 12.84,0 a6.42,4.13 0 1,0 -12.84,0 Z"
+        android:fillColor="#F28A8A" />
+    <path
+        android:pathData="M72.41,57 a6.42,4.13 0 1,0 12.84,0 a6.42,4.13 0 1,0 -12.84,0 Z"
+        android:fillColor="#F28A8A" />
+    <path
+        android:pathData="M33.91,42.33 a6.42,6.42 0 1,0 12.84,0 a6.42,6.42 0 1,0 -12.84,0 Z"
+        android:fillColor="#2A1A12" />
+    <path
+        android:pathData="M35.75,39.58 a2.29,2.3 0 1,0 4.59,0 a2.29,2.3 0 1,0 -4.59,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M63.25,42.33 a6.42,6.42 0 1,0 12.84,0 a6.42,6.42 0 1,0 -12.84,0 Z"
+        android:fillColor="#2A1A12" />
+    <path
+        android:pathData="M65.09,39.58 a2.29,2.3 0 1,0 4.58,0 a2.29,2.3 0 1,0 -4.58,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M50.41,62.5 a4.59,5.96 0 1,0 9.17,0 a4.59,5.96 0 1,0 -9.17,0 Z"
+        android:fillColor="#C2414A" />
+</vector>

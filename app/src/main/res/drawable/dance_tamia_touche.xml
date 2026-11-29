@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "dance_tamia_touche", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M59.5,98 a12.5,12.5 0 1,0 25,0 a12.5,12.5 0 1,0 -25,0 Z"
+        android:fillColor="#D9894A" />
+    <path
+        android:pathData="M115.5,98 a12.5,12.5 0 1,0 25,0 a12.5,12.5 0 1,0 -25,0 Z"
+        android:fillColor="#D9894A" />
+    <path
+        android:pathData="M90,122 a10,5 0 1,0 20,0 a10,5 0 1,0 -20,0 Z"
+        android:fillColor="#F6E3C4" />
+    <path
+        android:pathData="M59.9,98 a12.1,12.1 0 1,0 24.2,0 a12.1,12.1 0 1,0 -24.2,0 Z"
+        android:fillColor="#2A1A12" />
+    <path
+        android:pathData="M63.2,93.6 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M74.42,102.4 a1.98,1.98 0 1,0 3.96,0 a1.98,1.98 0 1,0 -3.96,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M115.9,98 a12.1,12.1 0 1,0 24.2,0 a12.1,12.1 0 1,0 -24.2,0 Z"
+        android:fillColor="#2A1A12" />
+    <path
+        android:pathData="M119.2,93.6 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M130.42,102.4 a1.98,1.98 0 1,0 3.96,0 a1.98,1.98 0 1,0 -3.96,0 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M95.5,125 a4.5,5.5 0 1,0 9,0 a4.5,5.5 0 1,0 -9,0 Z"
+        android:fillColor="#C2414A" />
+</vector>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "clothing_beret_silhouette", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M12.79,47.52 a43.22,20.48 0 1,0 86.44,0 a43.22,20.48 0 1,0 -86.44,0 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M18.34,55.16 a36.66,9.9 0 0,0 73.33,0"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="4.58"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M50.27,18.42 H55.14 a0.77,0.77 0 0,1 0.77,0.77 V27.81 a0.77,0.77 0 0,1 -0.77,0.77 H50.27 a0.77,0.77 0 0,1 -0.77,-0.77 V19.19 a0.77,0.77 0 0,1 0.77,-0.77 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M36.66,40.5 a21.09,5.58 0 0,1 42.17,0"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="3.67"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M18.79,58.83 a3.21,3.21 0 1,0 6.42,0 a3.21,3.21 0 1,0 -6.42,0 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.83"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

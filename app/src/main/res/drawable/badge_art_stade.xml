@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Badge art "stade", rebuilt from the Figma CSS (scene boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <group>
+        <clip-path android:pathData="M50,0 A50,50 0 1,1 50,100 A50,50 0 1,1 50,0 Z" />
+        <path
+            android:pathData="M0,0 H100 V100 H0 Z"
+            android:fillColor="#F5A66B" />
+        <path
+            android:pathData="M0,0 H100 V42.65 H0 Z"
+            android:fillColor="#F7C08A" />
+        <path
+            android:pathData="M10.29,47.05 a14.71,14.7 0 1,0 29.42,0 a14.71,14.7 0 1,0 -29.42,0 Z"
+            android:fillColor="#FFE27A" />
+        <path
+            android:pathData="M2.47,79.41 H97.53 a2.47,2.47 0 0,1 2.47,2.47 V97.53 a2.47,2.47 0 0,1 -2.47,2.47 H2.47 a2.47,2.47 0 0,1 -2.47,-2.47 V81.88 a2.47,2.47 0 0,1 2.47,-2.47 Z"
+            android:fillColor="#4F7A5A" />
+        <path
+            android:pathData="M5.88,80.88 a44.12,22.06 0 0,1 88.24,0 Z"
+            android:fillColor="#EEF2F5"
+            android:strokeColor="#8A96A3"
+            android:strokeWidth="1.47"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M22.06,80.88 a27.94,14.34 0 0,1 55.88,0"
+            android:strokeColor="#C5CDD5"
+            android:strokeWidth="1.47"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M26.47,80.88 a23.53,19.12 0 0,1 47.06,0"
+            android:strokeColor="#C5CDD5"
+            android:strokeWidth="1.1"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M54.47,15.44 H73.47 a3,3 0 0,1 3,3 V77.88 a3,3 0 0,1 -3,3 H54.47 a3,3 0 0,1 -3,-3 V18.44 a3,3 0 0,1 3,-3 Z"
+            android:fillColor="#EEF2F5"
+            android:strokeColor="#8A96A3"
+            android:strokeWidth="1.47"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M52.35,15.44 H59.41 a0.88,0.88 0 0,1 0.88,0.88 V21.91 a0.88,0.88 0 0,1 -0.88,0.88 H52.35 a0.88,0.88 0 0,1 -0.88,-0.88 V16.32 a0.88,0.88 0 0,1 0.88,-0.88 Z"
+            android:fillColor="#8A96A3" />
+        <path
+            android:pathData="M29.41,60.29 L58.82,23.53"
+            android:strokeColor="#8A96A3"
+            android:strokeWidth="0.74"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

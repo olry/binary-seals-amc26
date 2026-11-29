@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "dance_tamia_joie", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M59.5,98 a12.5,12.5 0 1,0 25,0 a12.5,12.5 0 1,0 -25,0 Z"
+        android:fillColor="#D9894A" />
+    <path
+        android:pathData="M115.5,98 a12.5,12.5 0 1,0 25,0 a12.5,12.5 0 1,0 -25,0 Z"
+        android:fillColor="#D9894A" />
+    <path
+        android:pathData="M90,122 a10,5 0 1,0 20,0 a10,5 0 1,0 -20,0 Z"
+        android:fillColor="#F6E3C4" />
+    <path
+        android:pathData="M63,101 a9,6 0 0,1 18,0"
+        android:strokeColor="#2A1A12"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M119,101 a9,6 0 0,1 18,0"
+        android:strokeColor="#2A1A12"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M94,123 a6,3 0 0,0 12,0"
+        android:strokeColor="#2A1A12"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

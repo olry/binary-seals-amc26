@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "clothing_tshirt_groupe_silhouette", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M36.71,11.17 L55,16.3 L73.29,11.17 L100.73,22.17 L100.73,39.04 L86.09,39.04 L82.44,36.84 L82.44,84.5 L27.56,84.5 L27.56,36.84 L23.91,39.04 L9.27,39.04 L9.27,22.17 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M41.06,31.34 H68.94 a4.4,4.4 0 0,1 4.4,4.4 V63.6 a4.4,4.4 0 0,1 -4.4,4.4 H41.06 a4.4,4.4 0 0,1 -4.4,-4.4 V35.73 a4.4,4.4 0 0,1 4.4,-4.4 Z"
+        android:fillColor="#C4C4C4" />
+    <path
+        android:pathData="M41.66,35 H50.02 a1.32,1.32 0 0,1 1.32,1.32 V44.68 a1.32,1.32 0 0,1 -1.32,1.32 H41.66 a1.32,1.32 0 0,1 -1.32,-1.32 V36.32 a1.32,1.32 0 0,1 1.32,-1.32 Z"
+        android:fillColor="#C4C4C4" />
+    <path
+        android:pathData="M62.51,56.08 H69.49 a1.1,1.1 0 0,1 1.1,1.1 V64.15 a1.1,1.1 0 0,1 -1.1,1.1 H62.51 a1.1,1.1 0 0,1 -1.1,-1.1 V57.18 a1.1,1.1 0 0,1 1.1,-1.1 Z"
+        android:fillColor="#C4C4C4" />
+    <path
+        android:pathData="M49.64,33.17 H62.18 a1.98,1.98 0 0,1 1.98,1.98 V64.19 a1.98,1.98 0 0,1 -1.98,1.98 H49.64 a1.98,1.98 0 0,1 -1.98,-1.98 V35.15 a1.98,1.98 0 0,1 1.98,-1.98 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="1.38"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M38.5,75.33 H71.5"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

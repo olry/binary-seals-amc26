@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "face_tile_endormi_silhouette", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M18.34,46 a36.66,36.67 0 1,0 73.33,0 a36.66,36.67 0 1,0 -73.33,0 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M24.75,57 a6.42,4.13 0 1,0 12.84,0 a6.42,4.13 0 1,0 -12.84,0 Z"
+        android:fillColor="#C4C4C4" />
+    <path
+        android:pathData="M72.41,57 a6.42,4.13 0 1,0 12.84,0 a6.42,4.13 0 1,0 -12.84,0 Z"
+        android:fillColor="#C4C4C4" />
+    <path
+        android:pathData="M34.84,44.17 a6.41,2.29 0 0,0 12.83,0"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="3.21"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M62.34,44.17 a6.41,2.29 0 0,0 12.83,0"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="3.21"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M82.5,3.84 H99 L82.5,20.33 H99"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.29"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M51.34,60.66 a3.66,2.29 0 1,0 7.33,0 a3.66,2.29 0 1,0 -7.33,0 Z"
+        android:fillColor="#C4C4C4" />
+</vector>

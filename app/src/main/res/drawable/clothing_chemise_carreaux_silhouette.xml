@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "clothing_chemise_carreaux_silhouette", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M36.21,11.17 L55,16.3 L73.79,11.17 L101.97,22.17 L101.97,39.04 L86.94,39.04 L83.18,36.84 L83.18,84.5 L26.82,84.5 L26.82,36.84 L23.06,39.04 L8.03,39.04 L8.03,22.17 Z"
+        android:fillColor="#C4C4C4"
+        android:strokeColor="#C4C4C4"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

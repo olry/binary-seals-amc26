@@ -1,0 +1,184 @@
+{
+  "items": [
+    {
+      "id": "hoodie",
+      "name": "Hoodie",
+      "slot": "TOP",
+      "imageUrl": "hoodie.png"
+    },
+    {
+      "id": "hoodie-mtl",
+      "name": "Hoodie Ville de Montréal",
+      "slot": "TOP",
+      "imageUrl": "hoodie-mtl.png"
+    },
+    {
+      "id": "hoodie-amc",
+      "name": "Hoodie AMC 2026",
+      "slot": "TOP",
+      "imageUrl": "hoodie-amc.png"
+    },
+    {
+      "id": "hoodie-intact",
+      "name": "Hoodie Intact",
+      "slot": "TOP",
+      "imageUrl": "hoodie-intact.png"
+    },
+    {
+      "id": "hoodie-ets",
+      "name": "Hoodie ÉTS",
+      "slot": "TOP",
+      "imageUrl": "hoodie-ets.png"
+    },
+    {
+      "id": "hoodie-redbull",
+      "name": "Hoodie Red Bull",
+      "slot": "TOP",
+      "imageUrl": "hoodie-redbull.png"
+    },
+    {
+      "id": "chemise-rouge",
+      "name": "Chemise à carreaux rouge",
+      "slot": "TOP",
+      "imageUrl": "chemise.png"
+    },
+    {
+      "id": "manteau-hiver",
+      "name": "Manteau d'hiver",
+      "slot": "TOP",
+      "imageUrl": "manteau.png"
+    },
+    {
+      "id": "chandail-hockey",
+      "name": "Chandail de hockey",
+      "slot": "TOP",
+      "imageUrl": "hockey.png"
+    },
+    {
+      "id": "beret",
+      "name": "Béret montréalais",
+      "slot": "HAT",
+      "imageUrl": "beret.png"
+    },
+    {
+      "id": "maillot-cycliste",
+      "name": "Maillot de cycliste",
+      "slot": "TOP",
+      "imageUrl": "maillot-cycliste.png"
+    },
+    {
+      "id": "maillot-equipe",
+      "name": "Maillot d'équipe",
+      "slot": "TOP",
+      "imageUrl": "maillot-equipe.png"
+    },
+    {
+      "id": "tshirt-groupe",
+      "name": "T-shirt de groupe",
+      "slot": "TOP",
+      "imageUrl": "tshirt-groupe.png"
+    },
+    {
+      "id": "impermeable",
+      "name": "Imperméable",
+      "slot": "TOP",
+      "imageUrl": "impermeable.png"
+    },
+    {
+      "id": "chapeau-paille",
+      "name": "Chapeau de paille",
+      "slot": "HAT",
+      "imageUrl": "chapeau-paille.png"
+    },
+    {
+      "id": "patins",
+      "name": "Patins",
+      "slot": "ACCESSORY",
+      "imageUrl": "patins.png"
+    },
+    {
+      "id": "theme-hiver",
+      "name": "Hiver",
+      "slot": "BACKGROUND",
+      "imageUrl": "theme-hiver.png"
+    },
+    {
+      "id": "theme-printemps",
+      "name": "Printemps",
+      "slot": "BACKGROUND",
+      "imageUrl": "theme-printemps.png"
+    },
+    {
+      "id": "theme-ete",
+      "name": "Été",
+      "slot": "BACKGROUND",
+      "imageUrl": "theme-ete.png"
+    },
+    {
+      "id": "theme-marque",
+      "name": "Marque blanche",
+      "slot": "BACKGROUND",
+      "imageUrl": "theme-marque.png"
+    },
+    {
+      "id": "theme-automne",
+      "name": "Automne",
+      "slot": "BACKGROUND",
+      "imageUrl": "theme-automne.png"
+    },
+    {
+      "id": "visage-neutre",
+      "name": "Neutre",
+      "slot": "FACE",
+      "imageUrl": "visage-neutre.png"
+    },
+    {
+      "id": "visage-content",
+      "name": "Content",
+      "slot": "FACE",
+      "imageUrl": "visage-content.png"
+    },
+    {
+      "id": "visage-surpris",
+      "name": "Surpris",
+      "slot": "FACE",
+      "imageUrl": "visage-surpris.png"
+    },
+    {
+      "id": "visage-clin-doeil",
+      "name": "Clin d'œil",
+      "slot": "FACE",
+      "imageUrl": "visage-clin-doeil.png"
+    },
+    {
+      "id": "visage-amoureux",
+      "name": "Amoureux",
+      "slot": "FACE",
+      "imageUrl": "visage-amoureux.png"
+    },
+    {
+      "id": "visage-endormi",
+      "name": "Endormi",
+      "slot": "FACE",
+      "imageUrl": "visage-endormi.png"
+    },
+    {
+      "id": "visage-etoiles",
+      "name": "Étoiles",
+      "slot": "FACE",
+      "imageUrl": "visage-etoiles.png"
+    },
+    {
+      "id": "tuque-montreal",
+      "name": "Tuque de Montréal",
+      "slot": "HAT",
+      "imageUrl": "tuque-montreal.png"
+    },
+    {
+      "id": "parapluie-intact",
+      "name": "Parapluie Intact",
+      "slot": "ACCESSORY",
+      "imageUrl": "parapluie-intact.png"
+    }
+  ]
+}

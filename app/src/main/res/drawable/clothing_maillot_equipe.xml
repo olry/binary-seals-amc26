@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "clothing_maillot_equipe", rebuilt from the Figma CSS (shape boxes and colors). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="92dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+    <path
+        android:pathData="M36.71,11.17 L55,16.3 L73.29,11.17 L100.73,22.17 L100.73,39.04 L86.09,39.04 L82.44,36.84 L82.44,84.5 L27.56,84.5 L27.56,36.84 L23.91,39.04 L9.27,39.04 L9.27,22.17 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M34.84,36.83 a1.83,1.84 0 1,0 3.66,0 a1.83,1.84 0 1,0 -3.66,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M34.38,44.17 a2.29,2.29 0 1,0 4.59,0 a2.29,2.29 0 1,0 -4.59,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M38.04,51.5 a2.29,2.29 0 1,0 4.59,0 a2.29,2.29 0 1,0 -4.59,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M33.91,58.83 a2.75,2.75 0 1,0 5.5,0 a2.75,2.75 0 1,0 -5.5,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M37.59,66.17 a2.75,2.75 0 1,0 5.5,0 a2.75,2.75 0 1,0 -5.5,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M33.46,73.5 a3.21,3.21 0 1,0 6.41,0 a3.21,3.21 0 1,0 -6.41,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M69.66,40.5 a1.84,1.83 0 1,0 3.67,0 a1.84,1.83 0 1,0 -3.67,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M71.04,47.83 a2.29,2.29 0 1,0 4.59,0 a2.29,2.29 0 1,0 -4.59,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M67.38,55.16 a2.29,2.29 0 1,0 4.59,0 a2.29,2.29 0 1,0 -4.59,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M70.59,62.5 a2.75,2.75 0 1,0 5.5,0 a2.75,2.75 0 1,0 -5.5,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M66.91,69.84 a2.75,2.75 0 1,0 5.5,0 a2.75,2.75 0 1,0 -5.5,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M70.12,77.16 a3.21,3.21 0 1,0 6.41,0 a3.21,3.21 0 1,0 -6.41,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M53.16,58.83 a1.84,1.83 0 1,0 3.67,0 a1.84,1.83 0 1,0 -3.67,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M49.04,66.17 a2.29,2.29 0 1,0 4.59,0 a2.29,2.29 0 1,0 -4.59,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M56.38,66.17 a2.29,2.29 0 1,0 4.59,0 a2.29,2.29 0 1,0 -4.59,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M52.25,73.5 a2.75,2.75 0 1,0 5.5,0 a2.75,2.75 0 1,0 -5.5,0 Z"
+        android:fillColor="#3C7DD9" />
+    <path
+        android:pathData="M27.5,12.08 a27.5,8.25 0 0,0 55,0"
+        android:strokeColor="#3C7DD9"
+        android:strokeWidth="3.67"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M36.71,11.17 L55,16.3 L73.29,11.17 L100.73,22.17 L100.73,39.04 L86.09,39.04 L82.44,36.84 L82.44,84.5 L27.56,84.5 L27.56,36.84 L23.91,39.04 L9.27,39.04 L9.27,22.17 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M45.84,11.17 a9.16,6.18 0 0,0 18.33,0"
+        android:strokeColor="#3C7DD9"
+        android:strokeWidth="4.58"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
